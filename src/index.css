@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #ff4000;
+  --color-ink: #0b0b0b;
+  --color-coal: #161616;
+  --color-ash: #9a9a9a;
+  --color-mist: #e6e6e6;
+}
+
+@font-face {
+  font-family: "basis33";
+  src: url("https://meez.design/web/media/ext/47a28c1e2fef21f6.woff2") format("woff2");
+  font-display: swap;
+}
+
+:root { color-scheme: dark; }
+html { scrollbar-gutter: stable; } /* no layout jump when a pack opens and locks the page */
+body {
+  margin: 0;
+  background: #0b0b0b;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.font-pixel { font-family: "basis33", "VT323", monospace; }
+::selection { background: #0b0b0b; color: #ff4000; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
